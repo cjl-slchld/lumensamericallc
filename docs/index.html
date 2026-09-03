@@ -4,20 +4,20 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="NJ's PSE&amp;G Certified Trade Ally for commercial LED lighting and HVAC upgrades. Office, multifamily, retail and hospitality. $0 upfront on qualifying projects.">
-    <meta property="og:title" content="NJ Commercial LED &amp; HVAC Upgrades | PSE&amp;G Trade Ally — Lumens America">
+    <meta property="og:title" content="NJ Commercial LED &amp; HVAC | PSE&amp;G Trade Ally — Lumens America">
     <meta property="og:description" content="New Jersey's PSE&G Certified Trade Ally for commercial office, multifamily, retail, and hospitality properties. LED lighting and HVAC. We handle every application, rebate, and inspection.">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://lumensamericallc.com/">
-    <meta property="og:image" content="https://lumensamericallc.com/website%20images/hero%20background.png">
+    <meta property="og:image" content="https://lumensamericallc.com/website%20images/Mixed-Use%20%26%20Portfolio.png">
     <link rel="canonical" href="https://lumensamericallc.com/">
     <link rel="icon" href="favicon.svg" type="image/svg+xml">
     <link rel="apple-touch-icon" href="apple-touch-icon.png">
-    <meta property="og:image:alt" content="Lumens America — PSE&G Certified Trade Ally in New Jersey">
+    <meta property="og:image:alt" content="Mixed-use New Jersey building with ground-floor retail and apartments above">
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="NJ Commercial LED &amp; HVAC Upgrades | PSE&amp;G Trade Ally — Lumens America">
+    <meta name="twitter:title" content="NJ Commercial LED &amp; HVAC | PSE&amp;G Trade Ally — Lumens America">
     <meta name="twitter:description" content="NJ's PSE&amp;G Certified Trade Ally for commercial LED lighting &amp; HVAC. $0 upfront on qualifying projects. All 21 NJ counties.">
-    <meta name="twitter:image" content="https://lumensamericallc.com/website%20images/hero%20background.png">
-    <title>NJ Commercial LED &amp; HVAC Upgrades | PSE&amp;G Trade Ally — Lumens America</title>
+    <meta name="twitter:image" content="https://lumensamericallc.com/website%20images/Mixed-Use%20%26%20Portfolio.png">
+    <title>NJ Commercial LED &amp; HVAC | PSE&amp;G Trade Ally — Lumens America</title>
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -38,7 +38,7 @@
             "Union County, NJ", "Passaic County, NJ", "Morris County, NJ",
             "Somerset County, NJ", "Hunterdon County, NJ", "Warren County, NJ",
             "Sussex County, NJ", "Middlesex County, NJ", "Monmouth County, NJ",
-            "Mercer County, NJ", "Ocean County, NJ", "Monmouth County, NJ",
+            "Mercer County, NJ", "Ocean County, NJ",
             "Atlantic County, NJ", "Burlington County, NJ", "Camden County, NJ",
             "Cape May County, NJ", "Cumberland County, NJ", "Gloucester County, NJ",
             "Salem County, NJ"
@@ -201,7 +201,7 @@
     .btn-outline:hover{border-color:rgba(255,255,255,0.7);color:#fff;background:rgba(255,255,255,0.07);}
     .badge{display:inline-flex;align-items:center;gap:6px;background:var(--amber);color:var(--navy-dark);font-size:10.5px;font-weight:700;padding:5px 12px;border-radius:20px;letter-spacing:0.04em;margin-bottom:16px;}
     /* HERO */
-    .hero{background-color:var(--navy-dark);background:linear-gradient(rgba(13,27,42,0.78) 0%,rgba(0,43,92,0.60) 100%),url('website%20images/hero%20background.png') center/cover no-repeat;min-height:100vh;display:flex;flex-direction:column;justify-content:center;padding:140px 64px 88px;position:relative;overflow:hidden;}
+    .hero{background-color:var(--navy-dark);background:linear-gradient(rgba(13,27,42,0.82) 0%,rgba(20,32,47,0.70) 42%,rgba(13,27,42,0.88) 100%),url('website%20images/Mixed-Use%20%26%20Portfolio.png') center/cover no-repeat;min-height:100vh;display:flex;flex-direction:column;justify-content:center;padding:140px 64px 88px;position:relative;overflow:hidden;}
     .hero::before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,0.025) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,0.025) 1px,transparent 1px);background-size:64px 64px;pointer-events:none;}
     .hero::after{content:"";position:absolute;top:-20%;right:-10%;width:60vw;height:60vw;background:radial-gradient(circle,rgba(201,151,58,0.07) 0%,transparent 65%);pointer-events:none;}
     .hero-inner{max-width:1320px;margin:0 auto;width:100%;position:relative;z-index:1;}
@@ -408,6 +408,10 @@
     @media(max-width:640px){.cmp-row{grid-template-columns:1fr;}.cmp-row>:not(.cmp-label){display:none;}.cmp-head .cmp-hcell:not(:first-child){display:none;}}
     @media(max-width:1024px){
         .svc-grid,.mkts-grid,.testi-grid,.incl-grid{grid-template-columns:repeat(2,1fr);}
+        /* 3-card grids leave one orphan card in a 2-col layout; centre it */
+        .svc-grid>.svc-card:last-child:nth-child(odd){grid-column:1/-1;max-width:calc(50% - 12px);margin-inline:auto;}
+        .mkts-grid>.mkt-card:last-child:nth-child(odd){grid-column:1/-1;max-width:calc(50% - 10px);margin-inline:auto;}
+        .prog-grid>.prog-card:last-child:nth-child(odd){grid-column:auto;}
         .prog-grid{grid-template-columns:repeat(3,1fr);}
         .contact-wrap,.bento-grid,.svc-area-inner{grid-template-columns:1fr;gap:40px;}
         .footer-top{grid-template-columns:1fr 1fr;}
@@ -582,12 +586,12 @@
         <div>
             <span class="eyebrow eyebrow-muted">What We Do</span>
             <h2 class="section-h2">Our Services</h2>
-            <p class="section-sub">Comprehensive energy upgrade solutions for commercial office, multi-unit residential, and retail and hospitality properties across New Jersey &mdash; from audit to installation to rebate collection.</p>
+            <p class="section-sub">Comprehensive energy upgrade solutions for commercial office, multi-unit residential, retail, and hospitality properties across New Jersey &mdash; from audit to installation to rebate collection.</p>
         </div>
     </div>
     <div class="svc-grid">
         <div class="svc-card reveal">
-            <img src="website%20images/program%20card%20led%20lighting%20retrofit.png" alt="Commercial LED lighting retrofit in a New Jersey office" loading="lazy">
+            <img src="website%20images/program%20card%20led%20lighting%20retrofit.png" alt="Retail store interior in New Jersey after a commercial LED lighting retrofit" loading="lazy">
             <div class="svc-body">
                 <div class="svc-title">LED Lighting</div>
                 <p class="svc-desc">High-performance LED fixtures for offices, residential common areas, and retail spaces. The right lighting design enhances productivity, elevates product displays, and cuts energy costs from day one.</p>
@@ -646,10 +650,10 @@
         <div class="section-header reveal">
             <span class="eyebrow eyebrow-muted">Who We Serve</span>
             <h2 class="section-h2">The Property Types We Focus On</h2>
-            <p class="section-sub">From a single office suite to a multi-site portfolio &mdash; LED and HVAC upgrades for commercial office, multi-unit residential, and retail and hospitality properties in New Jersey.</p>
+            <p class="section-sub">From a single office suite to a multi-site portfolio &mdash; LED and HVAC upgrades for commercial office, multi-unit residential, retail, and hospitality properties in New Jersey.</p>
         </div>
         <div class="mkts-grid">
-            <div class="mkt-card reveal rd1">
+            <div class="mkt-card reveal">
                 <img src="website%20images/commericial%20office%20prescriptive%20rebates.png" alt="Commercial office LED upgrade New Jersey PSE&amp;G Prescriptive rebate" loading="lazy">
                 <div class="mkt-body">
                     <div class="mkt-title">Commercial Office</div>
@@ -662,7 +666,7 @@
                 <div class="mkt-body">
                     <div class="mkt-title">Multi-Unit Residential</div>
                     <p class="mkt-sub">Common-area LED, HVAC for individual units, and PSE&amp;G's Multifamily Direct Install program &mdash; zero disruption to tenants.</p>
-                    <span class="mkt-pill">Multifamily &middot; Direct Install</span>
+                    <span class="mkt-pill">Multi-Unit &middot; PSE&amp;G Multifamily Program</span>
                 </div>
             </div>
             <div class="mkt-card reveal rd2">
@@ -674,6 +678,7 @@
                 </div>
             </div>
         </div>
+        <p class="section-sub" style="text-align:center;max-width:760px;margin:32px auto 0;">These three property types are our focus. If your building is a different type, call us and we will tell you honestly whether we are the right fit.</p>
     </div>
 </section>
 
@@ -763,7 +768,7 @@
     <div class="section-inner">
         <div class="section-header reveal">
             <span class="eyebrow eyebrow-muted">PSE&amp;G Programs</span>
-            <h2 class="section-h2">The Right Program for Every Facility</h2>
+            <h2 class="section-h2">The Right Program for Your Property</h2>
             <p class="section-sub">PSE&amp;G offers five distinct incentive programs &mdash; each structured for a different facility size and profile. Lumens America navigates all of them.</p>
         </div>
         <div class="prog-grid">
@@ -853,10 +858,6 @@
             <span class="eyebrow eyebrow-muted">No Guesswork</span>
             <h2 class="section-h2">What You Get &mdash; Exactly</h2>
             <p class="section-sub">When you schedule a free energy audit, here's precisely what's included. No upsells, no surprises.</p>
-        </div>
-        <div style="border-radius:var(--rlg);overflow:hidden;margin-bottom:40px;height:260px;position:relative;">
-            <img src="website%20images/wat%20you%20get%20section%20accent.png" alt="LED ceiling panel close-up" loading="lazy" style="width:100%;height:100%;object-fit:cover;object-position:center;">
-            <div style="position:absolute;inset:0;background:linear-gradient(100deg,rgba(0,27,42,0.72) 0%,rgba(0,43,92,0.35) 55%,transparent 100%);"></div>
         </div>
         <div class="incl-grid">
             <div class="incl-card reveal">
